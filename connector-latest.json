@@ -1,0 +1,12 @@
+{
+  "product": "tryaitoday-claude-connector",
+  "version": "1.2.0",
+  "launcher": 1,
+  "packages": "2a178903a65ff8142b243e411af43e8000fb0700c08842fbe4e8a69dae8ec019",
+  "update": "https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/connector-v1.2.0/connector-update-v1.2.0.json.gz",
+  "size": 30770,
+  "sha256": "527da88fddb04de34bf20415ca8822dbf7eca81e87de8d22c7ab9a6e4e58d7a0",
+  "windows": "https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/connector-v1.2.0/TryAIToday-Claude-Connector-windows-v1.2.0.zip",
+  "mac": "https://github.com/codewithsiddique-04/autocapcut-releases/releases/download/connector-v1.2.0/TryAIToday-Claude-Connector-mac-v1.2.0.zip",
+  "signature": "wOWlJrCIEY9rjDJXluRj22VMxdFs6RXuUF6k1WjrODFFEYhu1Om2eAKZqD3aJgMUK5VFccAdnV47n1o+itarAQ=="
+}
